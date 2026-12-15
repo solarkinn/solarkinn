@@ -25,7 +25,7 @@
 <a href="https://github.com/solarkinn#year-list-container">
 <picture>
   <source media="(max-width: 640px)" srcset="./assets/contribution-observatory-mobile.svg" />
-  <img src="./assets/contribution-observatory.svg" width="100%" alt="GitHub contribution grid: 1358 contributions, 137 active days, 19-day longest streak. Past 30 days: 128; past 7 days: 69. Full text readout below." />
+  <img src="./assets/contribution-observatory.svg" width="100%" alt="GitHub contribution grid: 1368 contributions, 139 active days, 19-day longest streak. Past 30 days: 133; past 7 days: 51. Full text readout below." />
 </picture>
 </a>
 
@@ -34,18 +34,18 @@
 
 | Measurement | Reading |
 | :--- | :--- |
-| Past 365 days | 1358 contributions |
-| Days active | 137 of 365 |
+| Past 365 days | 1368 contributions |
+| Days active | 139 of 365 |
 | Longest streak | 19 consecutive days in this window |
-| Past 30 days | 128 contributions |
-| Past 7 days | 69 contributions |
-| Window | 2025-12-15 → 2026-12-14 |
+| Past 30 days | 133 contributions |
+| Past 7 days | 51 contributions |
+| Window | 2025-12-16 → 2026-12-15 |
 | Peak day | 38 contributions · 2026-07-28 |
-| Latest day | 0 contributions · 2026-12-14 (still in progress) |
+| Latest day | 5 contributions · 2026-12-15 (still in progress) |
 
 One 3D tile per UTC day; weeks in columns, Sunday–Saturday in rows. Height and green intensity: 0, 1–3, 4–9, 10–19, 20+ contributions. Blank cells fall outside the window. The teal scanner and its muted trail are decorative. Counts include GitHub contributions, not just commits.
 
-<sub>Last refreshed: <b>2026-12-14 07:57:36 UTC</b> · Scheduled hourly; GitHub may delay runs.</sub>
+<sub>Last refreshed: <b>2026-12-15 05:12:51 UTC</b> · Scheduled hourly; GitHub may delay runs.</sub>
 
 [View GitHub contribution calendar](https://github.com/solarkinn#year-list-container) · [Update history](https://github.com/solarkinn/solarkinn/actions/workflows/contribution-observatory.yml)
 
